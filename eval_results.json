@@ -1,0 +1,185 @@
+{
+  "accuracy": 1.0,
+  "results": [
+    {
+      "question": "What certification does this person hold?",
+      "answer": "SnowPro Core Certification \u2014 Snowflake",
+      "expected_keyword": "snowpro",
+      "passed": true,
+      "sources": [
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1"
+      ]
+    },
+    {
+      "question": "When was the SnowPro Core certification issued?",
+      "answer": "The SnowPro Core certification was issued in August 2026.",
+      "expected_keyword": "aug",
+      "passed": true,
+      "sources": [
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1"
+      ]
+    },
+    {
+      "question": "What programming languages does this person know?",
+      "answer": "Python, SQL, JavaScript",
+      "expected_keyword": "python",
+      "passed": true,
+      "sources": [
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1"
+      ]
+    },
+    {
+      "question": "What cloud provider is used in the e-commerce pipeline project?",
+      "answer": "AWS",
+      "expected_keyword": "aws",
+      "passed": true,
+      "sources": [
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1"
+      ]
+    },
+    {
+      "question": "How many synthetic records was the pipeline load-tested against?",
+      "answer": "The pipeline was load-tested against 1,000,000 synthetic records.",
+      "expected_keyword": "1,000,000",
+      "passed": true,
+      "sources": [
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1"
+      ]
+    },
+    {
+      "question": "What was the load time achieved in the load test?",
+      "answer": "The load time achieved in the load test was 3.3 seconds.",
+      "expected_keyword": "3.3",
+      "passed": true,
+      "sources": [
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1"
+      ]
+    },
+    {
+      "question": "What tool is used for change-data-capture in the pipeline project?",
+      "answer": "Snowflake Streams and Tasks",
+      "expected_keyword": "streams",
+      "passed": true,
+      "sources": [
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1"
+      ]
+    },
+    {
+      "question": "What vector database is used in the PDF RAG chatbot project?",
+      "answer": "ChromaDB",
+      "expected_keyword": "chromadb",
+      "passed": true,
+      "sources": [
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1"
+      ]
+    },
+    {
+      "question": "What library is used for PDF text extraction in the RAG chatbot?",
+      "answer": "PyPDF",
+      "expected_keyword": "pypdf",
+      "passed": true,
+      "sources": [
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1"
+      ]
+    },
+    {
+      "question": "What interface framework is used for the RAG chatbot's UI?",
+      "answer": "Streamlit",
+      "expected_keyword": "streamlit",
+      "passed": true,
+      "sources": [
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1"
+      ]
+    },
+    {
+      "question": "What university did this person get their master's degree from?",
+      "answer": "Concordia University of Wisconsin, USA",
+      "expected_keyword": "concordia",
+      "passed": true,
+      "sources": [
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1"
+      ]
+    },
+    {
+      "question": "What was the GPA in the master's program?",
+      "answer": "The GPA in the master's program was 3.43.",
+      "expected_keyword": "3.43",
+      "passed": true,
+      "sources": [
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1"
+      ]
+    },
+    {
+      "question": "What is this person's bachelor's degree in?",
+      "answer": "Electronics and Telecommunication.",
+      "expected_keyword": "electronics",
+      "passed": true,
+      "sources": [
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1"
+      ]
+    },
+    {
+      "question": "What data modeling techniques are listed?",
+      "answer": "Data Vault, SCD Type 2, database design.",
+      "expected_keyword": "data vault",
+      "passed": true,
+      "sources": [
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1"
+      ]
+    },
+    {
+      "question": "How many behavioral customer segments does the RFM model create?",
+      "answer": "The RFM model creates five behavioral customer segments.",
+      "expected_keyword": "five",
+      "passed": true,
+      "sources": [
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1",
+        "Nehal_Nadipalli_Resume (2).pdf p.1"
+      ]
+    }
+  ]
+}
